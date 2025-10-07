@@ -1,0 +1,22 @@
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+		System.out.println("Enter the number: ");
+		int s = sc.nextInt();
+		if(s%2==0){
+		    System.out.println(s+"Even");
+		} else {
+		    System.out.println(s+"odd");
+		}
+	}
+}
+
+
+
+output:
+Enter the number: 
+1815
+1815odd
+

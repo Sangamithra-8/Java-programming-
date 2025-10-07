@@ -1,0 +1,47 @@
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Student name: ");
+        String name = sc.nextLine();
+        System.out.print("Enter mark 1: ");
+        int m1 = sc.nextInt();
+        System.out.print("Enter mark 2: ");
+        int m2 = sc.nextInt();
+        System.out.print("Enter mark 3: ");
+        int m3 = sc.nextInt();
+        System.out.print("Enter mark 4: ");
+        int m4 = sc.nextInt();
+        System.out.print("Enter mark 5: ");
+        int m5 = sc.nextInt();
+        int total = m1+m2+m3+m4+m5;
+        double average = total/5.0;
+        System.out.println("\n---Student Mark Sheet---");
+        System.out.println("Name :"+name);
+        System.out.println("Mark 1 :"+m1);
+        System.out.println("Mark 2 :"+m2);
+        System.out.println("Mark 3 :"+m3);
+        System.out.println("Mark 4 :"+m4);
+        System.out.println("Mark 5 :"+m5);
+        System.out.println("Average :"+average);
+       
+    }
+}
+
+output:
+
+Enter Student name: yaaa
+Enter mark 1: 99
+Enter mark 2: 99
+Enter mark 3: 99
+Enter mark 4: 99
+Enter mark 5: 99
+
+---Student Mark Sheet---
+Name :yaaa
+Mark 1 :99
+Mark 2 :99
+Mark 3 :99
+Mark 4 :99
+Mark 5 :99
+Average :99.0

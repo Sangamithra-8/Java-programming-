@@ -1,0 +1,36 @@
+import java.util.*;
+public class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.print("Enter name: ");
+		String name = sc.nextLine();
+		System.out.print("Enter age: ");
+		String age = sc.nextLine();
+		System.out.print("Enter gender: ");
+		String gender = sc.nextLine();
+		System.out.print("Enter clg name: ");
+		String clg = sc.nextLine();
+		System.out.print("Enter city: ");
+		String city = sc.nextLine();
+		System.out.println("\n--Personal Details--");
+		System.out.println("name:" + name);
+		System.out.println("age:" + age);
+		System.out.println("gender:" + gender);
+		System.out.println("clg:" + clg);
+		System.out.println("city:" + city);
+	}
+}
+
+output
+Enter name: yaa
+Enter age: 20
+Enter gender: female
+Enter clg name: KRCE
+Enter city: bangalire   oer  re
+
+--Personal Details--
+name:yaa
+age:20
+gender:female
+clg:KRCE
+city:bangalore
